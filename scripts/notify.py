@@ -1,9 +1,9 @@
-"""Envoie la vidéo du calendrier de l'Avent du jour par WhatsApp (CallMeBot).
+"""Envoie la vidéo du calendrier de l'Avent du jour par Telegram.
 
 Lit feed.xml, cherche « case N » (N = jour du mois, Europe/Zurich),
 envoie un seul message par jour, pas avant 07:00, et note l'envoi dans notified.txt.
 """
-import os, re, sys, urllib.parse, urllib.request
+import html, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -30,9 +30,9 @@ if now.hour < 7 and os.environ.get("FORCE") != "1":
 if os.path.exists(STATE) and today in open(STATE).read().split():
     stop("Déjà envoyé aujourd'hui.")
 
-phone, apikey = os.environ.get("CALLMEBOT_PHONE"), os.environ.get("CALLMEBOT_APIKEY")
-if not phone or not apikey:
-    stop("Secrets CALLMEBOT_PHONE / CALLMEBOT_APIKEY absents : rien envoyé.")
+token, chat_id = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+if not token or not chat_id:
+    stop("Secrets TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID absents : rien envoyé.")
 
 pattern = re.compile(rf"\bcase\s*{day}(?!\d)", re.IGNORECASE)
 match = None
@@ -48,15 +48,18 @@ if not match:
 
 title, vid, published = match
 url = f"https://www.youtube.com/watch?v={vid}"
-text = (f"🎄 *Calendrier de l'Avent – Jour {day:02d}*\n"
-        f"{title}\n"
+text = (f"🎄 <b>Calendrier de l'Avent – Jour {day:02d}</b>\n"
+        f"{html.escape(title)}\n"
         f"Publiée à {published:%H:%M}\n\n{url}")
-api = "https://api.callmebot.com/whatsapp.php?" + urllib.parse.urlencode(
-    {"phone": phone, "apikey": apikey, "text": text})
-with urllib.request.urlopen(api, timeout=60) as r:
-    body = r.read().decode("utf-8", "replace")
-if r.status != 200 or "error" in body.lower():
-    sys.exit(f"Échec CallMeBot ({r.status}) : {body[:300]}")
+data = urllib.parse.urlencode({"chat_id": chat_id, "text": text, "parse_mode": "HTML"}).encode()
+req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=data)
+try:
+    with urllib.request.urlopen(req, timeout=60) as r:
+        resp = json.load(r)
+except urllib.error.HTTPError as e:
+    sys.exit(f"Échec Telegram ({e.code}) : {e.read().decode('utf-8', 'replace')[:300]}")
+if not resp.get("ok"):
+    sys.exit(f"Échec Telegram : {resp}")
 
 with open(STATE, "a") as f:
     f.write(today + "\n")

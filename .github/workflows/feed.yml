@@ -27,10 +27,10 @@ jobs:
             "https://www.youtube.com/feeds/videos.xml?channel_id=UCHZ9htxKCs-a-cxvNWwJPmw"
           grep -q "<feed" feed.tmp
           mv feed.tmp feed.xml
-      - name: Ping WhatsApp
+      - name: Ping Telegram
         env:
-          CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
-          CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           FORCE: ${{ inputs.force && '1' || '0' }}
         run: python3 scripts/notify.py
       - name: Commit si changé
