@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCHZ9htxKCs-a-cxvNWwJPmw"/>
+ <id>yt:channel:HZ9htxKCs-a-cxvNWwJPmw</id>
+ <yt:channelId>HZ9htxKCs-a-cxvNWwJPmw</yt:channelId>
+ <title>Luisier Affineur</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCHZ9htxKCs-a-cxvNWwJPmw"/>
+ <author>
+  <name>Luisier Affineur</name>
+  <uri>https://www.youtube.com/channel/UCHZ9htxKCs-a-cxvNWwJPmw</uri>
+ </author>
+ <published>2013-12-12T10:07:11+00:00</published>
+ <entry>
+  <id>yt:video:Q8VkVLYJujU</id>
+  <yt:videoId>Q8VkVLYJujU</yt:videoId>
+  <yt:channelId>UCHZ9htxKCs-a-cxvNWwJPmw</yt:channelId>
+  <title>On ouvre la case 1 et on goûte un fromage corse !</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Q8VkVLYJujU"/>
+  <author>
+   <name>Luisier Affineur</name>
+   <uri>https://www.youtube.com/channel/UCHZ9htxKCs-a-cxvNWwJPmw</uri>
+  </author>
+  <published>2026-12-01T04:37:10+00:00</published>
+  <updated>2026-12-01T08:48:26+00:00</updated>
+  <media:group>
+   <media:title>On ouvre la case 1 et on goûte un fromage corse !</media:title>
+   <media:content url="https://www.youtube.com/v/Q8VkVLYJujU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/Q8VkVLYJujU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Bienvenue dans l'aventure du calendrier de l'avent fromages.
+
+👉https://linktr.ee/luisieraffineur
+
+-
+www.luisier-affineur.ch
+www.luisier-affineur.fr
+-</media:description>
+   <media:community>
+    <media:starRating count="478" average="5.00" min="1" max="5"/>
+    <media:statistics views="10759"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:DdFxpmtdpa8</id>
+  <yt:videoId>DdFxpmtdpa8</yt:videoId>
+  <yt:channelId>UCHZ9htxKCs-a-cxvNWwJPmw</yt:channelId>
+  <title>On goûte un fromage mexicain et on ne s’attendait pas à ça</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/DdFxpmtdpa8"/>
+  <author>
+   <name>Luisier Affineur</name>
+   <uri>https://www.youtube.com/channel/UCHZ9htxKCs-a-cxvNWwJPmw</uri>
+  </author>
+  <published>2026-11-26T19:52:00+00:00</published>
+  <updated>2026-11-28T23:10:12+00:00</updated>
+  <media:group>
+   <media:title>On goûte un fromage mexicain et on ne s’attendait pas à ça</media:title>
+   <media:content url="https://www.youtube.com/v/DdFxpmtdpa8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/DdFxpmtdpa8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Avec mon père, on déguste le queso Cotija, un fromage mexicain au lait de vache, salé et friable. Il doit son nom à la ville de Cotija, dans l’État du Michoacán, et il est traditionnellement fabriqué dans les montagnes entre le Michoacán et le Jalisco. 
+
+Au Mexique, on l’émiette sur les enchiladas, les tacos ou le maïs grillé. Nous, on le goûte nature pour découvrir toute sa saveur.
+
+#fromage #luisier #cheese #fromages #luisieraffineur</media:description>
+   <media:community>
+    <media:starRating count="15291" average="5.00" min="1" max="5"/>
+    <media:statistics views="473382"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:yHjK0sHTgdY</id>
+  <yt:videoId>yHjK0sHTgdY</yt:videoId>
+  <yt:channelId>UCHZ9htxKCs-a-cxvNWwJPmw</yt:channelId>
+  <title>Mon père mange une raclette tout seul</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/yHjK0sHTgdY"/>
+  <author>
+   <name>Luisier Affineur</name>
+   <uri>https://www.youtube.com/channel/UCHZ9htxKCs-a-cxvNWwJPmw</uri>
+  </author>
+  <published>2026-11-22T17:18:52+00:00</published>
+  <updated>2026-11-25T22:05:54+00:00</updated>
+  <media:group>
+   <media:title>Mon père mange une raclette tout seul</media:title>
+   <media:content url="https://www.youtube.com/v/yHjK0sHTgdY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/yHjK0sHTgdY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Mon père déguste une raclette au feu de bois devant sa cheminée. Il s’agit d’une raclette de l’alpage de Savolaire !</media:description>
+   <media:community>
+    <media:starRating count="21633" average="5.00" min="1" max="5"/>
+    <media:statistics views="677045"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:hVbYg5EY0m4</id>
+  <yt:videoId>hVbYg5EY0m4</yt:videoId>
+  <yt:channelId>UCHZ9htxKCs-a-cxvNWwJPmw</yt:channelId>
+  <title>Je surprends mon père en train de faire une dinguerie</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/hVbYg5EY0m4"/>
+  <author>
+   <name>Luisier Affineur</name>
+   <uri>https://www.youtube.com/channel/UCHZ9htxKCs-a-cxvNWwJPmw</uri>
+  </author>
+  <published>2026-11-19T16:14:59+00:00</published>
+  <updated>2026-11-23T10:09:12+00:00</updated>
+  <media:group>
+   <media:title>Je surprends mon père en train de faire une dinguerie</media:title>
+   <media:content url="https://www.youtube.com/v/hVbYg5EY0m4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/hVbYg5EY0m4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>On déguste la raclette d’alpage de Savolaire, fabriquée par Sophie, fromagère, et son fils Kilian, lui aussi fromager. Et pour la goûter, on la fait fondre au feu de bois !
+
+#raclette #feudebois #fromage</media:description>
+   <media:community>
+    <media:starRating count="1540" average="5.00" min="1" max="5"/>
+    <media:statistics views="32664"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:MZZ-dedu8Bk</id>
+  <yt:videoId>MZZ-dedu8Bk</yt:videoId>
+  <yt:channelId>UCHZ9htxKCs-a-cxvNWwJPmw</yt:channelId>
+  <title>Papa goûte les Apéricubes pour la 1ère fois</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/MZZ-dedu8Bk"/>
+  <author>
+   <name>Luisier Affineur</name>
+   <uri>https://www.youtube.com/channel/UCHZ9htxKCs-a-cxvNWwJPmw</uri>
+  </author>
+  <published>2026-11-12T16:31:03+00:00</published>
+  <updated>2026-11-18T16:00:53+00:00</updated>
+  <media:group>
+   <media:title>Papa goûte les Apéricubes pour la 1ère fois</media:title>
+   <media:content url="https://www.youtube.com/v/MZZ-dedu8Bk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/MZZ-dedu8Bk/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Avec mon père, on goûte des Apéricube aux saveurs un peu bizarres. Il y en a qu’on aurait bien laissés dans le paquet. 😂
+
+#Fromage #cheese #luisier #fromages</media:description>
+   <media:community>
+    <media:starRating count="20402" average="5.00" min="1" max="5"/>
+    <media:statistics views="633323"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Hrjqnhat2wQ</id>
+  <yt:videoId>Hrjqnhat2wQ</yt:videoId>
+  <yt:channelId>UCHZ9htxKCs-a-cxvNWwJPmw</yt:channelId>
+  <title>On déguste un fromage au kéfir</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/Hrjqnhat2wQ"/>
+  <author>
+   <name>Luisier Affineur</name>
+   <uri>https://www.youtube.com/channel/UCHZ9htxKCs-a-cxvNWwJPmw</uri>
+  </author>
+  <published>2026-11-05T16:00:15+00:00</published>
+  <updated>2026-11-28T21:31:30+00:00</updated>
+  <media:group>
+   <media:title>On déguste un fromage au kéfir</media:title>
+   <media:content url="https://www.youtube.com/v/Hrjqnhat2wQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/Hrjqnhat2wQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🧀 Aujourd’hui, on déguste un fromage au kéfir, un produit original fabriqué à partir de lait fermenté. Le kéfir, obtenu grâce à des bactéries et des levures, apporte au fromage des arômes et des caractéristiques particulières.
+
+#Fromage #Kéfir #FromageArtisanal #LuisierAffineur</media:description>
+   <media:community>
+    <media:starRating count="17904" average="5.00" min="1" max="5"/>
+    <media:statistics views="536251"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:8Ci9M5q6KzA</id>
+  <yt:videoId>8Ci9M5q6KzA</yt:videoId>
+  <yt:channelId>UCHZ9htxKCs-a-cxvNWwJPmw</yt:channelId>
+  <title>Quelque chose a dévoré notre fromage</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/8Ci9M5q6KzA"/>
+  <author>
+   <name>Luisier Affineur</name>
+   <uri>https://www.youtube.com/channel/UCHZ9htxKCs-a-cxvNWwJPmw</uri>
+  </author>
+  <published>2026-10-29T17:51:22+00:00</published>
+  <updated>2026-11-29T15:45:27+00:00</updated>
+  <media:group>
+   <media:title>Quelque chose a dévoré notre fromage</media:title>
+   <media:content url="https://www.youtube.com/v/8Ci9M5q6KzA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/8Ci9M5q6KzA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🧀 Une raclette affinée pendant 1 AN avec des CIRONS ! 😱
+
+Ces minuscules acariens du fromage travaillent la croûte, participent à l’affinage et développent des arômes uniques. Mais quel goût a cette raclette après 12 mois ? 🤯
+
+Vous oseriez la goûter ? 👀
+
+#Raclette #Cirons #Affinage #Fromage #Fromagerie #CheeseLovers</media:description>
+   <media:community>
+    <media:starRating count="31499" average="5.00" min="1" max="5"/>
+    <media:statistics views="1331809"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:O7Fmj50UCIM</id>
+  <yt:videoId>O7Fmj50UCIM</yt:videoId>
+  <yt:channelId>UCHZ9htxKCs-a-cxvNWwJPmw</yt:channelId>
+  <title>On déguste un fromage au cacao 🍫</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/O7Fmj50UCIM"/>
+  <author>
+   <name>Luisier Affineur</name>
+   <uri>https://www.youtube.com/channel/UCHZ9htxKCs-a-cxvNWwJPmw</uri>
+  </author>
+  <published>2026-10-22T15:00:19+00:00</published>
+  <updated>2026-10-25T21:27:57+00:00</updated>
+  <media:group>
+   <media:title>On déguste un fromage au cacao 🍫</media:title>
+   <media:content url="https://www.youtube.com/v/O7Fmj50UCIM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/O7Fmj50UCIM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🧀🍫 Un fromage enrobé de cacao, ça donne quoi ?
+
+Aujourd’hui, on déguste le Fribourg, un fromage suisse à la particularité étonnante : son enrobage au cacao ! 🇨🇭
+
+#FromageSuisse #Fribourg #Cacao #DégustationFromage #Cheese</media:description>
+   <media:community>
+    <media:starRating count="35303" average="5.00" min="1" max="5"/>
+    <media:statistics views="1120617"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:arfjCVIrNjs</id>
+  <yt:videoId>arfjCVIrNjs</yt:videoId>
+  <yt:channelId>UCHZ9htxKCs-a-cxvNWwJPmw</yt:channelId>
+  <title>Mon père détruit la table à fromage</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/arfjCVIrNjs"/>
+  <author>
+   <name>Luisier Affineur</name>
+   <uri>https://www.youtube.com/channel/UCHZ9htxKCs-a-cxvNWwJPmw</uri>
+  </author>
+  <published>2026-10-15T16:13:23+00:00</published>
+  <updated>2026-11-24T22:28:29+00:00</updated>
+  <media:group>
+   <media:title>Mon père détruit la table à fromage</media:title>
+   <media:content url="https://www.youtube.com/v/arfjCVIrNjs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/arfjCVIrNjs/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Aujourd’hui, on déguste un cheddar anglais en forme de cœur ! 🧀❤️ Un fromage plutôt original, avec une forme qu’on n’a pas l’habitude de voir. On vous donne notre avis sur ce cheddar et surtout sur son goût !
+
+#Cheddar #Fromage #Dégustation #LuisierAffineur</media:description>
+   <media:community>
+    <media:starRating count="89643" average="5.00" min="1" max="5"/>
+    <media:statistics views="2249017"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:oHRbNLxSVno</id>
+  <yt:videoId>oHRbNLxSVno</yt:videoId>
+  <yt:channelId>UCHZ9htxKCs-a-cxvNWwJPmw</yt:channelId>
+  <title>Je fais goûter des Babibel aromatisés à mon père (ça tourne presque mal 😅)</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/oHRbNLxSVno"/>
+  <author>
+   <name>Luisier Affineur</name>
+   <uri>https://www.youtube.com/channel/UCHZ9htxKCs-a-cxvNWwJPmw</uri>
+  </author>
+  <published>2026-10-08T15:00:02+00:00</published>
+  <updated>2026-11-30T06:21:25+00:00</updated>
+  <media:group>
+   <media:title>Je fais goûter des Babibel aromatisés à mon père (ça tourne presque mal 😅)</media:title>
+   <media:content url="https://www.youtube.com/v/oHRbNLxSVno?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/oHRbNLxSVno/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Je fais goûter des Babybel aromatisés à mon père, affineur de fromage 🧀 Verdict de cette dégustation : bonne surprise ou sacrilège ? 😂 Vous les avez déjà goûtés ? 
+
+#luisier #fromage #cheese #fromages #babibel</media:description>
+   <media:community>
+    <media:starRating count="62016" average="5.00" min="1" max="5"/>
+    <media:statistics views="1731822"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:p-zntqIjS4o</id>
+  <yt:videoId>p-zntqIjS4o</yt:videoId>
+  <yt:channelId>UCHZ9htxKCs-a-cxvNWwJPmw</yt:channelId>
+  <title>Je fais goûter un fromage aux algues à mon père</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/p-zntqIjS4o"/>
+  <author>
+   <name>Luisier Affineur</name>
+   <uri>https://www.youtube.com/channel/UCHZ9htxKCs-a-cxvNWwJPmw</uri>
+  </author>
+  <published>2026-10-01T15:00:31+00:00</published>
+  <updated>2026-11-30T09:49:47+00:00</updated>
+  <media:group>
+   <media:title>Je fais goûter un fromage aux algues à mon père</media:title>
+   <media:content url="https://www.youtube.com/v/p-zntqIjS4o?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/p-zntqIjS4o/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Aujourd’hui, je fais goûter à papa un fromage de chèvre aux algues 🧀🌊
+
+Du chèvre et des algues… on était curieux de voir ce que ça donnait ensemble ! Est-ce que le goût de la mer se retrouve vraiment dans le fromage ? Je vous laisse découvrir sa réaction 😂
+
+Vous en avez déjà goûté, vous ? Et vous aimez quand on vous fait découvrir des fromages qui sortent un peu de l’ordinaire ?
+
+#FromageDeChèvre #FromageAuxAlgues #LuisierAffineur</media:description>
+   <media:community>
+    <media:starRating count="33684" average="5.00" min="1" max="5"/>
+    <media:statistics views="1277071"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:9azc_FJo600</id>
+  <yt:videoId>9azc_FJo600</yt:videoId>
+  <yt:channelId>UCHZ9htxKCs-a-cxvNWwJPmw</yt:channelId>
+  <title>Ils font ce fromage comme au Moyen Âge</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/9azc_FJo600"/>
+  <author>
+   <name>Luisier Affineur</name>
+   <uri>https://www.youtube.com/channel/UCHZ9htxKCs-a-cxvNWwJPmw</uri>
+  </author>
+  <published>2026-09-24T15:00:36+00:00</published>
+  <updated>2026-11-29T21:36:53+00:00</updated>
+  <media:group>
+   <media:title>Ils font ce fromage comme au Moyen Âge</media:title>
+   <media:content url="https://www.youtube.com/v/9azc_FJo600?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/9azc_FJo600/hqdefault.jpg" width="480" height="360"/>
+   <media:description>On est partis à la rencontre d’une fromagerie d’alpage exceptionnelle, inaccessible en voiture, où seulement 2 meules de Gruyère d’Alpage AOP sont fabriquées chaque jour pendant l’été 🧀⛰️
+ 
+Un savoir-faire complètement hors du temps.
+ 
+Vidéo réalisée en collaboration avec @gruyereaop 
+ 
+#gruyereaop #fromage #luisier #affineur #gruyere</media:description>
+   <media:community>
+    <media:starRating count="42414" average="5.00" min="1" max="5"/>
+    <media:statistics views="1346255"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:_s0lj3R7eA8</id>
+  <yt:videoId>_s0lj3R7eA8</yt:videoId>
+  <yt:channelId>UCHZ9htxKCs-a-cxvNWwJPmw</yt:channelId>
+  <title>Je fais goûter une Ricotta vegan à mon père</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/_s0lj3R7eA8"/>
+  <author>
+   <name>Luisier Affineur</name>
+   <uri>https://www.youtube.com/channel/UCHZ9htxKCs-a-cxvNWwJPmw</uri>
+  </author>
+  <published>2026-09-18T15:00:15+00:00</published>
+  <updated>2026-10-01T23:36:05+00:00</updated>
+  <media:group>
+   <media:title>Je fais goûter une Ricotta vegan à mon père</media:title>
+   <media:content url="https://www.youtube.com/v/_s0lj3R7eA8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/_s0lj3R7eA8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Je fais goûter une ricotta vegan à mon père ! Un fromage à base de noix de cajou.</media:description>
+   <media:community>
+    <media:starRating count="30517" average="5.00" min="1" max="5"/>
+    <media:statistics views="912157"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:hANfpNze71A</id>
+  <yt:videoId>hANfpNze71A</yt:videoId>
+  <yt:channelId>UCHZ9htxKCs-a-cxvNWwJPmw</yt:channelId>
+  <title>Cette année on ira nulle part…</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/hANfpNze71A"/>
+  <author>
+   <name>Luisier Affineur</name>
+   <uri>https://www.youtube.com/channel/UCHZ9htxKCs-a-cxvNWwJPmw</uri>
+  </author>
+  <published>2026-09-11T15:22:56+00:00</published>
+  <updated>2026-11-30T02:24:24+00:00</updated>
+  <media:group>
+   <media:title>Cette année on ira nulle part…</media:title>
+   <media:content url="https://www.youtube.com/v/hANfpNze71A?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/hANfpNze71A/hqdefault.jpg" width="480" height="360"/>
+   <media:description>‼️Attention, il n’en reste vraiment pas beaucoup, on sera très rapidement en rupture. Pour réserver le calendrier 👉 lien dans la bio.
+
+📆Le Calendrier de l’avent fromage est de retour ! Cette année, retour en France et en Suisse, deux pays qui ont façonnés notre passion du fromage. Et on vous le dit, on vous a trouvé du très très lourd cette année 😋
+
+#calendrier #calendrierfromage #fromages #luisier #calendrierdesfromages</media:description>
+   <media:community>
+    <media:starRating count="30503" average="5.00" min="1" max="5"/>
+    <media:statistics views="859783"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:RjNgnilwzuE</id>
+  <yt:videoId>RjNgnilwzuE</yt:videoId>
+  <yt:channelId>UCHZ9htxKCs-a-cxvNWwJPmw</yt:channelId>
+  <title>On fait déguster nos fromages au ZEVENT</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/RjNgnilwzuE"/>
+  <author>
+   <name>Luisier Affineur</name>
+   <uri>https://www.youtube.com/channel/UCHZ9htxKCs-a-cxvNWwJPmw</uri>
+  </author>
+  <published>2026-09-08T17:47:44+00:00</published>
+  <updated>2026-09-30T19:48:32+00:00</updated>
+  <media:group>
+   <media:title>On fait déguster nos fromages au ZEVENT</media:title>
+   <media:content url="https://www.youtube.com/v/RjNgnilwzuE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/RjNgnilwzuE/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Invités par @Nico_làLive  au ZEvent pour « arnaquer » les streamers en leur faisant payer nos dégustations de fromage à prix d’or… au profit des associations 😅🧀
+
+Bravo à toute l’équipe du Z EVENT et à cette génération capable de se mobiliser comme ça. Franchement, ça fait plaisir à voir ❤️
+
+Merci à nico là, anyme, byilhan, doigby, mastu, domingo, djilsi, etoiles, laink, émilien, hctuan, amixem, thomas deseur
+
+#fromage #zevent #luisier #cheese #fromages</media:description>
+   <media:community>
+    <media:starRating count="91677" average="5.00" min="1" max="5"/>
+    <media:statistics views="2106830"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>
