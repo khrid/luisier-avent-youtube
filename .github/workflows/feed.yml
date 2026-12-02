@@ -1,7 +1,7 @@
 name: Flux YouTube Avent
 on:
   schedule:
-    - cron: "17 * 1-24 12 *"   # chaque heure (UTC), du 1er au 24 décembre
+    - cron: "23 * 1-24 12 *"   # chaque heure (UTC), du 1er au 24 décembre (en plus des lancements de la tâche Claude)
   workflow_dispatch:
     inputs:
       force:
