@@ -18,7 +18,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   fetch:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim   # runner léger (conteneur, 1 vCPU) : curl + python3 suffisent
     steps:
       - uses: actions/checkout@v4
       - name: Récupère le flux
