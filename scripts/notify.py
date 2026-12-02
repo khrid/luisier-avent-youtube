@@ -34,13 +34,41 @@ token, chat_id = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_
 if not token or not chat_id:
     stop("Secrets TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID absents : rien envoyé.")
 
-pattern = re.compile(rf"\bcase\s*{day}(?!\d)", re.IGNORECASE)
-match = None
+MNS = {"m": "http://search.yahoo.com/mrss/"}
+this_day = re.compile(rf"\b(case|jour)\s*{day}(?!\d)|\b{day}\s*/\s*24\b", re.IGNORECASE)
+any_day = re.compile(r"\b(case|jour)\s*(\d{1,2})(?!\d)", re.IGNORECASE)
+advent = re.compile(r"avent|calendrier", re.IGNORECASE)
+
+entries = []
 for e in ET.parse("feed.xml").getroot().findall("a:entry", NS):
     title = e.find("a:title", NS).text or ""
+    desc_el = e.find("m:group/m:description", MNS)
+    desc = (desc_el.text if desc_el is not None else "") or ""
     published = datetime.fromisoformat(e.find("a:published", NS).text).astimezone(TZ)
-    if pattern.search(title) and published.month == 12:
-        match = (title, e.find("yt:videoId", NS).text, published)
+    link = e.find("a:link", NS).get("href", "")
+    entries.append((title, desc, published, e.find("yt:videoId", NS).text, "/shorts/" in link))
+
+
+def mentions_other_day(text):
+    return any(int(m.group(2)) != day for m in any_day.finditer(text))
+
+
+# 1) « case N » / « jour N » dans le titre ; 2) dans la description ;
+# 3) vidéo publiée aujourd'hui qui parle de l'Avent sans citer un autre jour.
+# À critère égal, la vidéo longue passe avant le Short.
+rules = [
+    lambda t, d, p: this_day.search(t),
+    lambda t, d, p: this_day.search(d) and not mentions_other_day(t),
+    lambda t, d, p: p.date() == now.date() and advent.search(t + " " + d)
+    and not mentions_other_day(t + " " + d),
+]
+match = None
+for rule in rules:
+    found = [x for x in entries if x[2].year == now.year and x[2].month == 12 and rule(x[0], x[1], x[2])]
+    if found:
+        found.sort(key=lambda x: (x[4], -x[2].timestamp()))
+        title, _, published, vid, _ = found[0]
+        match = (title, vid, published)
         break
 
 if not match:
