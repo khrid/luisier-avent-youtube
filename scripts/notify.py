@@ -5,7 +5,7 @@ envoie un seul message par jour, pas avant 07:00, et note l'envoi dans notified.
 """
 import html, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 TZ = ZoneInfo("Europe/Zurich")
@@ -54,12 +54,12 @@ def mentions_other_day(text):
 
 
 # 1) « case N » / « jour N » dans le titre ; 2) dans la description ;
-# 3) vidéo publiée aujourd'hui qui parle de l'Avent sans citer un autre jour.
+# 3) vidéo publiée aujourd'hui (ou dans l'heure avant minuit) qui parle de l'Avent sans citer un autre jour.
 # À critère égal, la vidéo longue passe avant le Short.
 rules = [
     lambda t, d, p: this_day.search(t),
     lambda t, d, p: this_day.search(d) and not mentions_other_day(t),
-    lambda t, d, p: p.date() == now.date() and advent.search(t + " " + d)
+    lambda t, d, p: (p + timedelta(hours=1)).date() == now.date() and advent.search(t + " " + d)
     and not mentions_other_day(t + " " + d),
 ]
 match = None
